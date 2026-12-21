@@ -1,34 +1,4 @@
 {
-  "https://tw.linkedin.com/jobs/view/senior-data-analyst-growth-marketing-at-coupang-4489416859": {
-    "title": "Senior Data Analyst (Growth Marketing)",
-    "company": "Coupang",
-    "source": "LinkedIn",
-    "first_seen": "2026-11-16"
-  },
-  "https://tw.linkedin.com/jobs/view/sr-spclst-business-insights-analytics-at-msd-taiwan-4481303830": {
-    "title": "Sr. Spclst, Business Insights & Analytics",
-    "company": "MSD Taiwan",
-    "source": "LinkedIn",
-    "first_seen": "2026-11-16"
-  },
-  "https://tw.linkedin.com/jobs/view/%E9%87%8F%E5%8C%96%E8%B3%87%E6%96%99%E5%88%86%E6%9E%90%E5%B8%AB-at-%E5%84%AA%E5%BC%8F%E8%B3%87%E6%9C%AC-uc-capital-4486214832": {
-    "title": "量化資料分析師",
-    "company": "優式資本 UC Capital",
-    "source": "LinkedIn",
-    "first_seen": "2026-11-16"
-  },
-  "https://tw.linkedin.com/jobs/view/business-intelligence-specialist-manager-at-btse-4489694195": {
-    "title": "Business Intelligence Specialist / Manager",
-    "company": "BTSE",
-    "source": "LinkedIn",
-    "first_seen": "2026-11-16"
-  },
-  "https://tw.linkedin.com/jobs/view/business-analyst%EF%BC%88%E4%BF%9D%E9%9A%AA%E8%A1%8C%E6%A5%AD-at-dxc-technology-4490308721": {
-    "title": "Business Analyst（保險行業)",
-    "company": "DXC Technology",
-    "source": "LinkedIn",
-    "first_seen": "2026-11-16"
-  },
   "https://tw.linkedin.com/jobs/view/data-analyst-opendata-commercial-asia-pacific-at-veeva-systems-4492892279": {
     "title": "Data Analyst - OpenData Commercial - Asia Pacific",
     "company": "Veeva Systems",
@@ -310,5 +280,65 @@
     "company": "凱基金控 KGI Financial",
     "source": "LinkedIn",
     "first_seen": "2026-12-14"
+  },
+  "https://tw.linkedin.com/jobs/view/data-analytic-analyst-at-align-technology-4503624659": {
+    "title": "Data Analytic Analyst",
+    "company": "Align Technology",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/business-analyst-at-ampstek-4502350473": {
+    "title": "Business Analyst",
+    "company": "Ampstek",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/%E3%80%90tw-life%E3%80%91jr-ai-business-analyst-at-chubb-4503444475": {
+    "title": "【TW Life】Jr. AI Business Analyst",
+    "company": "安達",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/business-analyst-at-ampstek-4502337865": {
+    "title": "Business Analyst",
+    "company": "Ampstek",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/business-analyst-testing-management-analyst-management-consultant-at-synpulse-4375133241": {
+    "title": "Business Analyst / Testing Management Analyst, Management Consultant",
+    "company": "Synpulse",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/%E8%B3%87%E6%96%99%E7%A7%91%E5%AD%B8%E5%AE%B6-%E9%87%8F%E5%8C%96%E8%B3%87%E6%96%99%E8%88%87%E7%AD%96%E7%95%A5%E6%94%AF%E6%8F%B4-at-%E5%84%AA%E5%BC%8F%E8%B3%87%E6%9C%AC-uc-capital-4496449182": {
+    "title": "資料科學家 (量化資料與策略支援)",
+    "company": "優式資本 UC Capital",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/data-project-engineer-analyst-at-air-liquide-4503419948": {
+    "title": "Data Project Engineer & Analyst",
+    "company": "Air Liquide",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/4499079625-business-analysis-cost-management-specialist-%E7%B6%93%E7%87%9F%E5%88%86%E6%9E%90%E6%9A%A8%E6%88%90%E6%9C%AC%E7%AE%A1%E7%90%86%E5%B8%AB-at-wonderland-group-4499079625": {
+    "title": "[4499079625]Business Analysis & Cost Management Specialist 經營分析暨成本管理師",
+    "company": "明門集團",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/business-analysis-manager-at-cisco-4503722984": {
+    "title": "Business Analysis Manager",
+    "company": "思科",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
+  },
+  "https://tw.linkedin.com/jobs/view/%E3%80%90%E7%94%A2%E5%93%81%E6%9D%BF%E5%A1%8A%E3%80%91%E4%BF%A1%E7%94%A8%E5%8D%A1%E6%A5%AD%E5%8B%99%E5%88%86%E6%9E%90%E4%BA%BA%E5%93%A1-business-analysis-at-cathay-united-bank-4502922226": {
+    "title": "【產品板塊】信用卡業務分析人員(Business Analysis)",
+    "company": "國泰世華銀行",
+    "source": "LinkedIn",
+    "first_seen": "2026-12-21"
   }
 }
